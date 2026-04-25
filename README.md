@@ -454,7 +454,3 @@ Please ensure new features are accompanied by tests in the `Test Files/` directo
 This project is intended for academic and research use. Please review the license terms before deploying in production environments.
 
 ---
-
-<div align="center">
-  <strong>Built with ❤️ using YOLOv8 · OpenCV · Streamlit · PyTorch</strong>
-</div>
