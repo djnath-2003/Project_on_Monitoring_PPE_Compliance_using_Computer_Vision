@@ -1,0 +1,10 @@
+PPE Detection Test Summary
+Generated: 2025-07-05 13:57:57
+
+Test Results:
+- Total Frames: 100
+- Compliance Rate: 90%
+- Violations: 10
+- Status: Test data
+
+This is test data for verifying download functionality.

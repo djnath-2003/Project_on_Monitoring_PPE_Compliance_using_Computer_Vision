@@ -1,0 +1,9 @@
+{
+  "test_data": true,
+  "timestamp": "2025-07-05T13:57:57.830238",
+  "results": {
+    "processed_frames": 100,
+    "total_violations": 5,
+    "compliance_rate": 95.0
+  }
+}
