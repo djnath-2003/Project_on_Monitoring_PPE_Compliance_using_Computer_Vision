@@ -377,8 +377,33 @@ MODEL_FILE_PATH       = "best.pt"
 
 ---
 
-## 🖼 UI Overview
+## 🖼 Screenshots & UI Overview
 
+---
+### 🏠 Homepage
+![Homepage](screenshots/Homepage.png)
+
+---
+### 📹 Attendance Dashboard
+![Attendance Dashboard](screenshots/Attendance_Dashboard.png)
+
+---
+### 🎥 Face Recognition and Registration
+![Face Recognition and Registration](screenshots/Face_Rec_and_Reg.png)
+
+---
+### 📷 Model Training
+![Model Training](screenshots/Model_Training.png)
+
+---
+### 👤 Violation Analysis
+![Violation Analysis](screenshots/Violation_Analysis.png)
+
+---
+### 📊 Compliace Rate Analysis
+![Compliace Rate Analysis](screenshots/Compliance_Rate_Analysis.png)
+
+---
 The interface is split between a **sidebar** for controls and a **tabbed main panel**:
 
 ```
